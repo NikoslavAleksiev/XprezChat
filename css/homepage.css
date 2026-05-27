@@ -1,0 +1,237 @@
+@font-face {
+    font-family: 'RacingObserver';
+    src: url('../assets/RacingObserverDemo-2vl4w.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #313338;
+    font-family: Arial, sans-serif;
+    color: #ccc;
+}
+
+.homepage-container {
+    height: 100vh;             
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding-top: 40px;
+    padding-bottom: 20px;      
+    box-sizing: border-box; 
+    gap: 40px;
+}
+
+#darkModeToggle {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+.icon-btn {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    padding: 0;
+    flex-shrink: 0;
+    line-height: 0;
+}
+
+.icon-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: #aaa;
+    display: block;
+    margin: auto;
+}
+
+.icon-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.icon-btn:hover svg {
+    fill: white;
+}
+
+
+.logo {
+    line-height: 1;
+    font-family: 'RacingObserver', Arial, sans-serif;
+    background: linear-gradient(90deg, rgba(0, 98, 66, 1) 0%, rgba(0, 168, 122, 1) 60%, rgba(0, 250, 154, 1) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 64px;
+    text-align: center;
+}
+
+.big-letter {
+    font-size: 80px;
+}
+
+
+.card {
+    background: #1e1f22;
+    padding: 20px;
+    border-radius: 14px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+
+.username-section {
+    width: 400px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.username-section input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background: #383a40;
+    color: white;
+    outline: none;
+}
+
+
+.primary-button {
+    background: rgba(0, 168, 122, 1);
+    border: none;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.primary-button:hover {
+    background: rgba(0, 250, 154, 1);
+}
+
+
+.rooms-section {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.or-text {
+    text-align: center;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.join-title {
+    font-size: 14px;
+    color: #aaa;
+    margin-top: 5px;
+    margin-bottom: -5px;
+    text-align: left;
+}
+
+
+.rooms-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 220px;  
+    overflow-y: auto; 
+    padding-right: 4px;
+}
+
+.rooms-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.rooms-list::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 3px;
+}
+
+
+.room-card {
+    background: #383a40;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.room-card:hover {
+    background: rgba(0, 250, 154, 1);
+    color: black;
+}
+
+
+.placeholder-text {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .homepage-container {
+        padding-top: 70px; 
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .card {
+        width: 90%;     
+        max-width: 360px; 
+    }
+}
+
+
+/* LIGHT MODE */
+body.light {
+    background: #e8e8e8;
+}
+
+body.light .card {
+    background: #ffffff;
+}
+
+body.light .username-section input {
+    background: #f0f0f0;
+    color: #000;
+}
+
+body.light .room-card {
+    background: #f0f0f0;
+}
+
+body.light .room-card:hover {
+    background: rgba(0, 168, 122, 0.8);
+}
+
+body.light .icon-btn svg {
+    fill: #555;
+}
+
+body.light .icon-btn:hover svg {
+    fill: #000;
+}
+
+body.light .join-title,
+body.light .or-text {
+    color: #555;
+}
